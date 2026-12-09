@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mural UFSC</title>
+  <link rel="manifest" href="/manifest.json">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header>
+    <h1>Mural UFSC</h1>
+  </header>
+
+  <main>
+    <!-- Tela 1: Identificação -->
+    <section id="tela-login" class="card">
+      <h2>Identificação</h2>
+      <p>Informe sua matrícula ou identificador:</p>
+      <input type="text" id="input-id" placeholder="Ex: 20231234" required>
+      <button id="btn-entrar">Acessar Mural</button>
+    </section>
+
+    <!-- Tela 2: Preferências e Mural -->
+    <section id="tela-mural" class="hidden">
+      <div class="card">
+        <div class="topo-usuario">
+          <span>Estudante: <strong id="lbl-usuario"></strong></span>
+          <button id="btn-sair" class="btn-secundario">Trocar</button>
+        </div>
+
+        <h3>Categorias de Interesse</h3>
+        <div id="lista-checkboxes" class="checkbox-grid"></div>
+        <button id="btn-salvar">Salvar Preferências e Ativar Notificações</button>
+      </div>
+
+      <div class="card">
+        <h3>Publicações para Você</h3>
+        <div id="lista-publicacoes"></div>
+      </div>
+    </section>
+  </main>
+
+  <script src="/app.js"></script>
+</body>
+</html>
