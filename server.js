@@ -10,7 +10,7 @@ app.use(express.static(path.join(__dirname, 'public')));
 
 // Configuração VAPID para Web Push
 webpush.setVapidDetails(
-  'mailto:neliopaganineto@gmail.com',
+  'mailto:email@gmail.com',
   chaves.publicKey,
   chaves.privateKey
 );
